@@ -40,8 +40,8 @@ mvn test               # run unit tests
 
 ## Team
 - **Diego Bedoya**
-- *[Nombre] Mendoza*
-- *[Nombre] Gómez*
+- *Juan Diego Mendoza*
+- *Juan Pablo Gómez*
 
 Built for Universidad Icesi (Algorithms & Programming II), 2026.
 Tile graphics: free Sokoban tileset (see its license in the original asset pack).
